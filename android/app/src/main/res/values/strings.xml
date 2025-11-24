@@ -1,0 +1,8 @@
+<resources>
+  <string name="app_name">rndemo</string>
+  <string name="expo_system_ui_user_interface_style" translatable="false">automatic</string>
+  <string name="expo_splash_screen_resize_mode" translatable="false">contain</string>
+  <string name="expo_splash_screen_status_bar_translucent" translatable="false">false</string>
+  <string name="StallionProjectId">6924159b8ef9a5ca681f6295</string>
+  <string name="StallionAppToken">spb_ZRYlX_07R1xS0yklutQUxGhuqod8k5f41AdnvKKqPb</string>
+</resources>
